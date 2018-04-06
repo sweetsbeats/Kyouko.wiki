@@ -6,10 +6,15 @@ In order for kyouko to work properly, you need to set up a very simple JSON file
 `
 {
     "token" : "",
+
     "lobbyName" : "",
+
     "password" : "",
+
     "OJServerSnowflake" : "",
+
     "logToText" : true   
+
 }
 `
 
