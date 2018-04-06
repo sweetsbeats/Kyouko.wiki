@@ -3,7 +3,6 @@ Welcome to the Kyouko-bot wiki!
 # How to set up your JSON file
 
 In order for kyouko to work properly, you need to set up a very simple JSON file with the correct structure, so the bot can find and pull the information.
-``
 {
     "token" : "",
 
